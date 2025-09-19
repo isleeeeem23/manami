@@ -1,0 +1,21 @@
+{
+  "short_name": "Manami",
+  "name": "Manami: Dream Weaver",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#111827",
+  "background_color": "#111827",
+  "description": "An application that uses AI to generate beautiful images from your dream descriptions."
+}
